@@ -1,5 +1,5 @@
-import { mount } from 'svelte';
-import App from './App.svelte';
+import { createRoot } from 'react-dom/client';
+import { App } from './App';
 
 const hostElement = document.createElement('div');
 hostElement.id = 'ai-follow-up-helper-root';
@@ -172,67 +172,6 @@ style.textContent = `
 
   .dark .panel-title {
     color: #eee;
-  }
-
-  .header-actions {
-    display: flex;
-    gap: 6px;
-    align-items: center;
-  }
-
-  .toggle-btn {
-    background: transparent;
-    border: none;
-    border-radius: 4px;
-    padding: 4px;
-    cursor: pointer;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    transition: background 0.15s;
-  }
-
-  .toggle-btn:hover {
-    background: #e8e8e8;
-  }
-
-  .dark .toggle-btn:hover {
-    background: #444;
-  }
-
-  .toggle-btn svg {
-    width: 16px;
-    height: 16px;
-    fill: #666;
-  }
-
-  .dark .toggle-btn svg {
-    fill: #aaa;
-  }
-
-  .lang-toggle {
-    background: #e8e8e8;
-    border: none;
-    border-radius: 4px;
-    padding: 4px 8px;
-    font-size: 11px;
-    font-weight: 600;
-    color: #555;
-    cursor: pointer;
-    transition: background 0.15s;
-  }
-
-  .lang-toggle:hover {
-    background: #ddd;
-  }
-
-  .dark .lang-toggle {
-    background: #444;
-    color: #ccc;
-  }
-
-  .dark .lang-toggle:hover {
-    background: #555;
   }
 
   .panel-content {
@@ -494,4 +433,5 @@ style.textContent = `
 `;
 shadowRoot.appendChild(style);
 
-mount(App, { target: container });
+const root = createRoot(container);
+root.render(<App />);

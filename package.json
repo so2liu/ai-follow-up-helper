@@ -24,11 +24,13 @@
   "devDependencies": {
     "@crxjs/vite-plugin": "^2.3.0",
     "@playwright/test": "^1.58.1",
-    "@sveltejs/vite-plugin-svelte": "^6.2.4",
     "@testing-library/jest-dom": "^6.9.1",
     "@types/chrome": "^0.1.36",
+    "@types/react": "^19.1.6",
+    "@types/react-dom": "^19.1.5",
     "@typescript-eslint/eslint-plugin": "^8.54.0",
     "@typescript-eslint/parser": "^8.54.0",
+    "@vitejs/plugin-react": "^4.5.2",
     "canvas": "^3.2.1",
     "eslint": "^9.39.2",
     "eslint-plugin-react": "^7.37.5",
@@ -36,12 +38,12 @@
     "globals": "^17.2.0",
     "jsdom": "^27.4.0",
     "sharp": "^0.34.5",
-    "svelte-check": "^4.3.6",
     "typescript": "^5.9.3",
     "vite": "^7.3.1",
     "vitest": "^4.0.18"
   },
   "dependencies": {
-    "svelte": "^5.49.1"
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
   }
 }

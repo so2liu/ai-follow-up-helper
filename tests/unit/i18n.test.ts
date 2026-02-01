@@ -28,7 +28,7 @@ describe('i18n', () => {
 
     it('returns Chinese translation when locale is zh_CN', () => {
       setLocale('zh_CN');
-      expect(t('addComment')).toBe('Add follow-up');
+      expect(t('addComment')).toBe('添加追问');
     });
   });
 

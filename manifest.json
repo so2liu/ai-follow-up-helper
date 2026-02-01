@@ -24,29 +24,16 @@
   },
   "content_scripts": [
     {
-      "matches": [
-        "https://chat.openai.com/*",
-        "https://chatgpt.com/*",
-        "https://claude.ai/*",
-        "https://gemini.google.com/*",
-        "https://grok.x.ai/*",
-        "https://grok.com/*",
-        "https://x.com/i/grok*",
-        "https://copilot.microsoft.com/*",
-        "https://poe.com/*",
-        "https://chat.mistral.ai/*",
-        "https://huggingface.co/chat/*",
-        "https://www.perplexity.ai/*",
-        "https://perplexity.ai/*"
-      ],
-      "js": ["src/content/index.ts"],
+      "matches": ["<all_urls>"],
+      "js": ["src/content/index.tsx"],
       "css": []
     }
   ],
   "permissions": [
     "contextMenus",
     "clipboardWrite",
-    "activeTab"
+    "activeTab",
+    "storage"
   ],
   "commands": {
     "add-follow-up": {
