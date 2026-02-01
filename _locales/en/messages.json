@@ -1,0 +1,14 @@
+{
+  "extName": {
+    "message": "AI Follow-up Helper",
+    "description": "Extension name"
+  },
+  "extDescription": {
+    "message": "Select text from AI responses and add follow-up comments for continuation prompts",
+    "description": "Extension description"
+  },
+  "addFollowUp": {
+    "message": "Add follow-up comment",
+    "description": "Context menu and keyboard shortcut description"
+  }
+}
