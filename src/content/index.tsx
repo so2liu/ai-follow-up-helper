@@ -70,12 +70,34 @@ style.textContent = `
     background: white;
     border-radius: 10px;
     padding: 12px;
+    padding-top: 8px;
     box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
   }
 
   .inline-comment-input.dark {
     background: #2d2d2d;
     box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+  }
+
+  .drag-handle {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 20px;
+    margin: -4px -8px 8px -8px;
+    cursor: move;
+    color: #999;
+    border-radius: 8px 8px 0 0;
+  }
+
+  .drag-handle:hover {
+    background: #f0f0f0;
+    color: #666;
+  }
+
+  .dark .drag-handle:hover {
+    background: #3d3d3d;
+    color: #aaa;
   }
 
   .selected-text-preview {
@@ -172,6 +194,33 @@ style.textContent = `
 
   .dark .panel-title {
     color: #eee;
+  }
+
+  .panel-settings-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: #666;
+    padding: 4px;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: color 0.15s, background 0.15s;
+  }
+
+  .panel-settings-btn:hover {
+    background: #e8e8e8;
+    color: #333;
+  }
+
+  .dark .panel-settings-btn {
+    color: #aaa;
+  }
+
+  .dark .panel-settings-btn:hover {
+    background: #444;
+    color: #fff;
   }
 
   .panel-content {

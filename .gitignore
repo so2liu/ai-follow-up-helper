@@ -37,3 +37,4 @@ playwright/.cache/
 
 # Generated icons (can be regenerated)
 # icons/*.png
+*.zip

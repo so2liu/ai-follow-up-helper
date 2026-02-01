@@ -58,4 +58,12 @@ chrome.runtime.onMessage.addListener((message) => {
     chrome.action.setBadgeText({ text: count > 0 ? String(count) : '' });
     chrome.action.setBadgeBackgroundColor({ color: '#4A90D9' });
   }
+
+  // Open popup/settings
+  if (message.type === 'OPEN_POPUP') {
+    chrome.action.openPopup().catch(() => {
+      // Fallback: open popup page in new tab if openPopup fails
+      chrome.tabs.create({ url: chrome.runtime.getURL('src/popup/index.html') });
+    });
+  }
 });
